@@ -1,0 +1,23 @@
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <label>Password</label>
+    <input type="password" id="password"/>
+    <button onclick="showPassword()">Show</button>
+    <button onclick="hidePassword()">Hide</button>
+</body>
+
+<script>
+    const showButton = document.getElementById("showButton")
+    const passwordField = document.getElementById("password")
+    function showPassword(){
+        passwordField.type="text"
+    }
+    function hidePassword(){
+        passwordField.type="password"
+    }
+</script>
+
+</html>

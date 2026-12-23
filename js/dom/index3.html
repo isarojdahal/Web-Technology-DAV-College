@@ -1,0 +1,27 @@
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <label>Password</label>
+    <input type="password" id="password"/>
+    <button onclick="toggleHideAndShow()" id="btn">Show</button>
+</body>
+
+<script>
+    const passwordField = document.getElementById("password")
+    const button = document.getElementById("btn")
+    
+    function toggleHideAndShow(){
+        if(passwordField.type=="password"){
+            passwordField.type="text"
+            button.innerText="Hide"
+        }
+        else if(passwordField.type=="text"){
+                passwordField.type="password"
+                button.innerText="Show"
+        }
+    }
+</script>
+
+</html>
