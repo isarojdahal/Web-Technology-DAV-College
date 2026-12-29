@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <label>
+        Status (Active/Inactive)
+    </label>
+    <input type="text" id="status"/>
+<br/>
+    <label>Add your short Remarks</label>
+    <input type="text" id="remarks"/>
+
+    <!-- <input type="button" value="Autofill"/> -->
+    <button onclick="autoFillTheForm()">Autofill</button>
+    <button onclick="clearTheForm()">Clear</button>
+</body>
+<script>
+    function autoFillTheForm(){
+        document.getElementById("status").value="Active"
+        document.getElementById("remarks").value="This is remarks"
+    }
+
+    function clearTheForm(){
+           document.getElementById("status").value=""
+        document.getElementById("remarks").value="" 
+    }
+</script>
+</html>
