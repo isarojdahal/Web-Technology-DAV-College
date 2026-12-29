@@ -3,17 +3,22 @@
     <head>
         <title></title>
     </head>
-
     <body>
         <div>
+            <p>This is pagagraph inside div</p>
             I am inside div
         </div>
-
-        
+        <!-- <div>
+            This is second div
+        </div> -->
         <script>
-            let element = document.querySelector("div")
-            element.innerHTML="<button>Click</button>"
+            // let element = document.querySelector("div")
+            // let element = document.querySelectorAll("div")
+            // element[0].innerHTML="<button>Click</button>"
+            // element[1].innerHTML="<button>Click</button>"
 
+            let element = document.querySelector("div>p")
+            console.log(element)
         </script>
     </body>
 
