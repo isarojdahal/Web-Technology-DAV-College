@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <div id="mydiv" style="height:200px;width:200px;background-color:teal;">
+        Inside div
+    </div>
+</body>
+<script>
+
+    document.getElementById("mydiv").addEventListener("mousemove",function(event){
+        // console.log(event)
+        document.getElementById("mydiv").innerText
+        =" screenx : "+event.screenX+" screen y: "+event.screenY
+    })
+</script>
+</html>
